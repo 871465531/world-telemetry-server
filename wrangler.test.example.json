@@ -1,0 +1,22 @@
+{
+  "name": "world-telemetry-test-20261202",
+  "account_id": "YOUR_CLOUDFLARE_ACCOUNT_ID",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false, "logs": { "enabled": false, "invocation_logs": false }, "traces": { "enabled": false } },
+  "triggers": { "crons": ["3 * * * *"] },
+  "ratelimits": [{
+    "name": "EDGE_LIMIT",
+    "namespace_id": "26120201",
+    "simple": { "limit": 60, "period": 60 }
+  }],
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "world-analytics-test-20261202",
+    "database_id": "REPLACE_WITH_VERIFIED_NEW_TEST_D1_UUID",
+    "migrations_dir": "migrations"
+  }]
+}

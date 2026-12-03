@@ -1,0 +1,10 @@
+node_modules/
+.npm-cache/
+.wrangler/
+.dev.vars*
+.env*
+wrangler.test.json
+wrangler.json
+DEPLOYMENT-COMPLETE.md
+PRODUCTION-DEPLOYMENT.md
+*.log
