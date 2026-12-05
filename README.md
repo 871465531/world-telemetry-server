@@ -1,6 +1,6 @@
 # World 每日使用统计接收服务
 
-版本 0.1.0。一个 Cloudflare Worker 接收 VRM 桌宠工作室的匿名 UTC 日定稿，环境各自绑定一个 D1。当前交付状态是本地候选。资源核对结果、源码哈希和回滚入口见 [World 变更交接](docs/World-变更交接.md)。
+版本 0.1.0。一个 Cloudflare Worker 接收 VRM 桌宠工作室的匿名 UTC 日定稿，环境各自绑定一个 D1。**生产端点已验证可用（2026-12-05）**：`https://telemetry.871465531.xyz/v1/daily`。资源核对结果、源码哈希和回滚入口见 [World 变更交接](docs/World-变更交接.md)；交接说明见 [HANDOFF.md](HANDOFF.md)。
 
 ## 实现与本地运行
 
